@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+
+<ScrollPane fitToWidth="true" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ui.AnalyticsController">
+   <content>
+      <VBox spacing="20.0">
+         <padding>
+            <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+         </padding>
+         <children>
+            <Label fx:id="budgetWarningLabel" text="Budget Exceeded!" textFill="RED" visible="false" managed="false" style="-fx-font-weight: bold; -fx-font-size: 14px;"/>
+            <HBox alignment="CENTER_LEFT" spacing="10.0">
+               <children>
+                  <Label text="Select Month:" />
+                  <DatePicker fx:id="monthPicker" />
+                  <Label fx:id="highestSpendLabel" style="-fx-font-weight: bold;" text="" />
+               </children>
+            </HBox>
+            <StackPane fx:id="categoryChartPane" prefHeight="300.0" style="-fx-border-color: #cccccc;" />
+            <StackPane fx:id="weeklyChartPane" prefHeight="300.0" style="-fx-border-color: #cccccc;" />
+            <StackPane fx:id="monthlyChartPane" prefHeight="300.0" style="-fx-border-color: #cccccc;" />
+         </children>
+      </VBox>
+   </content>
+</ScrollPane>

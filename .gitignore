@@ -1,0 +1,21 @@
+# Maven
+target/
+*.log
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Java
+*.class
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database (Keep the folder, but ignore the actual data file if you want)
+# If you want to commit a sample DB, remove the next line
+database/*.db
